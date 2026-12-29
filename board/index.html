@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>로그인</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:grid;place-items:center;padding:24px;background:#F4F5F7;color:#17181C;font:15px/1.5 Pretendard,"Apple SD Gothic Neo",sans-serif}
+form{width:100%;max-width:380px;background:#fff;border-radius:12px;padding:32px}form[hidden]{display:none}
+.logo{display:inline-block;background:#17181C;border-radius:8px;padding:12px 14px;margin-bottom:24px}
+.logo svg{display:block;height:18px;width:auto}
+label{display:block;font-size:18px;font-weight:700;margin-bottom:12px}
+input{width:100%;height:48px;border:1px solid #C9CDD5;border-radius:8px;padding:0 14px;font:inherit;font-size:16px;color:inherit}
+button{width:100%;height:48px;margin-top:12px;border:0;border-radius:8px;background:#2F6FED;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+button:hover{background:#255CCB}button:disabled{background:#8FB1F5;cursor:default}
+input:focus-visible,button:focus-visible{outline:2px solid #2F6FED;outline-offset:2px}
+p{margin-top:14px;font-size:14px;color:#5B616E}.e{color:#C4281C}
+</style></head><body>
+<form id="f" hidden>
+<div class="logo"><svg width="337" height="73" viewBox="0 0 337 73" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_68_155)">
+<path d="M0 2.35938H54.93C64.05 2.35938 70.65 4.32938 74.7 8.25938C78.76 12.1894 80.79 18.0594 80.79 25.8594C80.79 29.1994 80.32 32.2494 79.37 35.0194C78.43 37.7894 76.95 40.2094 74.93 42.2894C72.92 44.3694 70.26 45.9694 66.95 47.0994C63.65 48.2294 59.7 48.7994 55.1 48.7994H26.6V69.7494H0V2.35938ZM26.62 32.3694H43.8C47.13 32.3694 49.51 31.8194 50.93 30.7194C52.35 29.6194 53.05 27.8394 53.05 25.3894C53.05 22.8094 52.34 20.9694 50.93 19.8694C49.51 18.7694 47.14 18.2194 43.8 18.2194H26.62V32.3794V32.3694Z" fill="#EB0012"/>
+<path d="M88.06 2.35938H159.7V18.7794H114.68V27.8394H156.49V44.2594H114.68V53.3194H159.7V69.7394H88.06V2.35938Z" fill="#EB0012"/>
+<path d="M168.43 16.2802C171.48 11.2802 175.37 7.61023 180.09 5.28023C184.81 2.95023 189.56 1.49023 194.34 0.890234C199.12 0.290234 204.31 -0.00976562 209.91 -0.00976562C215.51 -0.00976562 220.7 0.290234 225.48 0.890234C230.26 1.49023 235.01 2.95023 239.73 5.28023C244.45 7.61023 248.33 11.2702 251.39 16.2802C254.44 21.2802 255.97 27.8702 255.97 36.0502C255.97 44.2302 254.44 50.8202 251.39 55.8202C248.34 60.8202 244.45 64.4902 239.73 66.8202C235.01 69.1502 230.26 70.6102 225.48 71.2102C220.7 71.8102 215.51 72.1102 209.91 72.1102C204.31 72.1102 199.12 71.8102 194.34 71.2102C189.56 70.6102 184.81 69.1502 180.09 66.8202C175.37 64.4902 171.48 60.8302 168.43 55.8202C165.38 50.8202 163.85 44.2302 163.85 36.0502C163.85 27.8702 165.38 21.2802 168.43 16.2802ZM196.79 50.5402C199.87 53.5902 204.25 55.1202 209.91 55.1202C215.57 55.1202 219.95 53.5902 223.03 50.5402C226.11 47.4902 227.66 42.6602 227.66 36.0502C227.66 29.4402 226.12 24.6102 223.03 21.5602C219.95 18.5102 215.57 16.9802 209.91 16.9802C204.25 16.9802 199.87 18.5102 196.79 21.5602C193.71 24.6102 192.16 29.4402 192.16 36.0502C192.16 42.6602 193.7 47.4902 196.79 50.5402Z" fill="#EB0012"/>
+<path d="M259.94 55.4994L300.34 19.3494H262.68V2.35938H336.21V17.0794L296.76 52.7594H335.18V69.7494H259.95V55.4994H259.94Z" fill="#EB0012"/>
+</g>
+<defs>
+<clipPath id="clip0_68_155">
+<rect width="336.2" height="72.11" fill="white"/>
+</clipPath>
+</defs>
+</svg></div>
+<label for="p">비밀번호를 넣어 주세요</label>
+<input id="p" type="password" autocomplete="current-password" autocapitalize="none" required aria-describedby="m">
+<button>현황판 열기</button>
+<p id="m" role="status">한 번 넣으면 이 브라우저에서는 바로 열려요.</p>
+</form>
+<noscript>자바스크립트를 켜 주세요.</noscript>
+<script>
+{
+const f=document.getElementById('f'),p=document.getElementById('p'),m=document.getElementById('m'),b=f.querySelector('button'),S=crypto.subtle;
+const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const get=async n=>{const r=await fetch(n,{cache:'no-cache'});if(!r.ok)throw Error('load');return r.json()};
+// 열쇠는 꺼내 볼 수 없는 형태로 이 브라우저에만 둔다.
+const db=(mode,fn)=>new Promise((ok,no)=>{const o=indexedDB.open('board',1);o.onupgradeneeded=()=>o.result.createObjectStore('k');o.onerror=()=>no(o.error);
+  o.onsuccess=()=>{const t=o.result.transaction('k',mode),q=fn(t.objectStore('k'));t.oncomplete=()=>{o.result.close();ok(q.result)};t.onerror=()=>no(t.error)}});
+const say=(t,e)=>{m.textContent=t;m.className=e?'e':'';b.disabled=false;f.hidden=false;p.focus()};
+const open_=async key=>{const d=await get('data.json');
+  const raw=await S.decrypt('RSA-OAEP',key,u(d.key)),k=await S.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const h=new TextDecoder().decode(await S.decrypt({name:'AES-GCM',iv:u(d.iv)},k,u(d.body)));
+  document.open();document.write(h);document.close()};
+const NET='불러오지 못했어요. 인터넷을 확인하고 다시 해 주세요.';
+f.onsubmit=async e=>{e.preventDefault();b.disabled=true;let key;
+  try{const j=await get('key.json');
+    const base=await S.importKey('raw',new TextEncoder().encode(p.value.toLowerCase().replace(/[^a-z0-9]/g,'')),'PBKDF2',false,['deriveKey']);
+    const k=await S.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:u(j.salt),iterations:j.iterations},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    let raw;try{raw=await S.decrypt({name:'AES-GCM',iv:u(j.iv)},k,u(j.priv))}catch{return say('비밀번호가 달라요. 다시 확인해 주세요.',1)}
+    key=await S.importKey('pkcs8',raw,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);
+    try{await db('readwrite',s=>s.put(key,'key'))}catch{}
+    await open_(key);
+  }catch{say(NET,1)}};
+(async()=>{let key;try{key=await db('readonly',s=>s.get('key'))}catch{}
+  if(!key){f.hidden=false;p.focus();return}
+  try{await open_(key)}catch(e){say(e.name==='OperationError'?'비밀번호가 바뀌었어요. 새 비밀번호를 넣어 주세요.':NET,1)}})();
+}
+</script></body></html>
